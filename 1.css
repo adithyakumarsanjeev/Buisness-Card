@@ -1,0 +1,13 @@
+.main{
+    background: blue;
+}
+.body{
+    font-family: verdana;
+    display:flex;
+    padding-left: 60px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+.para{
+    padding: 100px;
+}
